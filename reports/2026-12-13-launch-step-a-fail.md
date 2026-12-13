@@ -38,3 +38,15 @@ while the site is a private preview; 15 support mail not routed to Resend
 Stopped. Steps B (migration check) and C (move the live checking machine)
 were not started. The owner decides between installing `fontTools` on the
 Studio Mac and rerunning, or sending the failure to the builder first.
+
+## Rerun, same day: still FAIL, earlier guess was wrong
+
+With the owner's yes, the three libraries the engine's server build installs
+(pikepdf, pillow, fonttools) were installed for this project on the Studio Mac,
+and step A was rerun from the start. Same 6 failures.
+
+The missing library was not the cause. The engine's font step refuses any
+non-embedded font that is not Type1 or TrueType. The test document's
+unembedded font is a CID font, so the engine declines the document before it
+reaches the image rule these tests check. This is code behaviour and would be
+the same on the server. Decision left to the owner and builder.
