@@ -16,8 +16,9 @@ Dec 8 the site shows "No score" for such a file. The script still waits for a
 number, so it timed out.
 
 **One anonymous test row was created** in the live database. Nothing was
-charged. It goes away when the owner presses the report's delete button, or
-within 72 hours by itself. Deletion is not confirmed yet.
+charged. The owner deleted it minutes later with the report's own delete
+button, and the old link now answers 404, page not found. The site says copies
+in database backups, which never include the file, go within 7 days.
 
 **Next:** the builder updates the check to expect the "No score" answer. The
 final check is not rerun before that.
