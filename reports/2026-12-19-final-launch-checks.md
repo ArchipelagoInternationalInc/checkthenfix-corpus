@@ -1,15 +1,26 @@
-# Final launch checks, Dec 19: INTERIM
+# Final launch checks, Dec 19
 
-checkthenfix.com has been public since Dec 15. Checks run on 3330622. Paid
-repair is off. Nothing on the live site was changed.
+checkthenfix.com has been public since Dec 15. Checks run on 3330622, plus one
+handoff note. Paid repair is off. Nothing on the live site was changed except
+one test row (below).
 
-## Result so far
+## Result: 16 of 17 PASS, check 13 FAIL
 
-The check script without its final step: 15 of 15 lines PASS. Tests: 2057
-passed, 0 failed, 4 skipped. Sample agenda: 50 to 100, 0% of pixels changed.
+The final check ran once, on the owner's yes. Tests: 2057 passed, 0 failed, 4
+skipped. Sample agenda measured locally: 50 to 100, 0% of pixels changed.
 
-The final step, one anonymous test document through the live site, has NOT been
-run. It waits for the owner's yes.
+**Check 13 (one document through the live site) failed because the script is
+out of date, not because the site broke.** The site took the upload, checked it
+and published the report page. The sample has no accessibility tags, and since
+Dec 8 the site shows "No score" for such a file. The script still waits for a
+number, so it timed out.
+
+**One anonymous test row was created** in the live database. Nothing was
+charged. It goes away when the owner presses the report's delete button, or
+within 72 hours by itself. Deletion is not confirmed yet.
+
+**Next:** the builder updates the check to expect the "No score" answer. The
+final check is not rerun before that.
 
 ## Findings on the way
 
