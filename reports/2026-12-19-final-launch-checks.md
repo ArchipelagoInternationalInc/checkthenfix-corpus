@@ -4,7 +4,10 @@ checkthenfix.com has been public since Dec 15. Checks run on 3330622, plus one
 handoff note. Paid repair is off. Nothing on the live site was changed except
 one test row (below).
 
-## Result: 16 of 17 PASS, check 13 FAIL
+**Final result: 17 of 17 PASS on the rerun (last section).** The first run was
+16 of 17.
+
+## First run: 16 of 17 PASS, check 13 FAIL
 
 The final check ran once, on the owner's yes. Tests: 2057 passed, 0 failed, 4
 skipped. Sample agenda measured locally: 50 to 100, 0% of pixels changed.
@@ -33,7 +36,18 @@ The builder updated the check scripts and tests. Nothing on the site changed.
   needed.
 - Still open: the automatic session-end run is not told where the Liberation
   fonts are, so one repair test fails there. It passes when the folder is set.
-- The final check has not been rerun yet. It waits for the owner's yes.
+
+### Final result: 17 of 17 PASS
+
+The final check was rerun once, on the owner's yes. Check 13 passed: the live
+site took the untagged sample, checked it and showed "No score", as it should.
+
+**One more anonymous test row was created** in the live database. Nothing was
+charged. The owner deleted it with the report's own delete button, and the old
+link now answers 404, page not found. That makes two test rows today, one per
+final run, both deleted.
+
+Paid repair is still off.
 
 ## Findings on the way
 
