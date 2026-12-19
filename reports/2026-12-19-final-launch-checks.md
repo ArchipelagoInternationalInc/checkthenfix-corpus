@@ -23,6 +23,18 @@ in database backups, which never include the file, go within 7 days.
 **Next:** the builder updates the check to expect the "No score" answer. The
 final check is not rerun before that.
 
+## Rerun on 7210568, same day
+
+The builder updated the check scripts and tests. Nothing on the site changed.
+
+- All checks short of the final one: 15 of 15 PASS. Tests: 2062 passed, 0
+  failed, 4 skipped. Sample agenda: 50 to 100, 0% of pixels changed.
+- The font tests now set up their own fonts, so no outside settings file is
+  needed.
+- Still open: the automatic session-end run is not told where the Liberation
+  fonts are, so one repair test fails there. It passes when the folder is set.
+- The final check has not been rerun yet. It waits for the owner's yes.
+
 ## Findings on the way
 
 - The six paid-repair tests failing since November now pass. Correction to the
